@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+  font-family: inherit;
+}
+
+a {
+  @apply text-brand-600 transition-colors duration-200;
+}
+
+a:hover {
+  @apply text-brand-800;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-full bg-gradient-to-r from-brand-500 to-brand-700 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-brand-500/25 transition hover:shadow-brand-600/30 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-full border border-slate-200/70 bg-white/80 px-5 py-2.5 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-brand-200 hover:text-brand-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-400;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-slate-600;
+}
+
+.form-label {
+  @apply block text-xs font-semibold uppercase tracking-wide text-slate-500;
+}
+
+.form-control,
+.form-select,
+textarea {
+  @apply block w-full rounded-2xl border border-slate-200/70 bg-white/90 px-4 py-3 text-sm text-slate-900 shadow-sm transition focus:border-brand-400 focus:outline-none focus:ring-2 focus:ring-brand-100;
+}
+
+input[type='file'] {
+  @apply cursor-pointer;
+}
+
+.form-error {
+  @apply mt-1 text-xs font-semibold text-rose-600;
+}
+
+.card {
+  @apply rounded-[32px] bg-white/90 shadow-[0_30px_80px_-40px_rgba(15,23,42,0.35)] backdrop-blur;
+}
+
+.card-body {
+  @apply p-8;
+}
+
+.table {
+  @apply min-w-full divide-y divide-slate-200 text-sm;
+}
+
+.table thead {
+  @apply bg-slate-50/80 text-left text-xs font-semibold uppercase tracking-wide text-slate-500;
+}
+
+.table tbody tr {
+  @apply transition hover:bg-slate-50;
+}
+
+.table tbody td {
+  @apply whitespace-nowrap px-4 py-3 text-slate-700;
+}
+
+.line-clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
